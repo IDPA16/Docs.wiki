@@ -1,0 +1,5 @@
+[Introduction to genetic algorithms](http://www.ai-junkie.com/ga/intro/gat1.html)  
+[introduction to neural networks](http://www.ai-junkie.com/ann/evolved/nnt1.html)  
+  
+[How do CNN's work?](http://cs231n.github.io/convolutional-networks/)  
+[How do CNN's work? In Depth](http://neuralnetworksanddeeplearning.com/chap6.html)  
