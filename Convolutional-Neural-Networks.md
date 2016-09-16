@@ -3,3 +3,4 @@
   
 [How do CNN's work?](http://cs231n.github.io/convolutional-networks/)  
 [How do CNN's work? In Depth](http://neuralnetworksanddeeplearning.com/chap6.html)  
+[Explanation of pretty much everything](http://ufldl.stanford.edu/tutorial/)  
