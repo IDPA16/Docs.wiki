@@ -4,4 +4,7 @@
 [How do CNN's work?](http://cs231n.github.io/convolutional-networks/)  
 [How do CNN's work? In Depth](http://neuralnetworksanddeeplearning.com/chap6.html)  
 [Explanation of pretty much everything](http://ufldl.stanford.edu/tutorial/)  
-[Train convolutional neural networks with genetic algorithms](http://www.sersc.org/journals/IJUNESST/vol8_no11/31.pdf)
+[Train convolutional neural networks with genetic algorithms](http://www.sersc.org/journals/IJUNESST/vol8_no11/31.pdf)  
+[Vector Calculus: Understanding the Gradient](https://betterexplained.com/articles/vector-calculus-understanding-the-gradient/)  
+[Calculus: Building Intuition for the Derivative](https://betterexplained.com/articles/calculus-building-intuition-for-the-derivative/)  
+[Understanding Pythagorean Distance and the Gradient](https://betterexplained.com/articles/understanding-pythagorean-distance-and-the-gradient/)  
