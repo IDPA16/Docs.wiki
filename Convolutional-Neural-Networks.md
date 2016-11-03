@@ -13,3 +13,4 @@
 
 [Backpropagation by example](https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/)  
 [Python source code](https://github.com/mattm/simple-neural-network/blob/master/neural-network.py)  
+[NEAT FAQ](http://www.cs.ucf.edu/~kstanley/neat.html)  
