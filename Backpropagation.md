@@ -1,0 +1,2 @@
+[Handle epochs](http://stackoverflow.com/questions/22615185/looping-through-training-data-in-neural-networks-backpropagation-algorithm)  
+[Graphical representation](http://galaxy.agh.edu.pl/~vlsi/AI/backp_t_en/backprop.html)
