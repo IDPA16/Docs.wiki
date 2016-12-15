@@ -6,4 +6,6 @@
 [Explanation of pretty much everything](http://ufldl.stanford.edu/tutorial/)  
 [Train convolutional neural networks with genetic algorithms](http://www.sersc.org/journals/IJUNESST/vol8_no11/31.pdf)  
   
+[Backpropagation in CNNs](http://neuralnetworksanddeeplearning.com/chap2.html)
+
 [NEAT FAQ](http://www.cs.ucf.edu/~kstanley/neat.html)  
