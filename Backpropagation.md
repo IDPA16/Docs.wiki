@@ -5,5 +5,7 @@
 [Calculus: Building Intuition for the Derivative](https://betterexplained.com/articles/calculus-building-intuition-for-the-derivative/)  
 [Understanding Pythagorean Distance and the Gradient](https://betterexplained.com/articles/understanding-pythagorean-distance-and-the-gradient/)  
 
+[Using neural nets to recognize handwritten digits](http://neuralnetworksanddeeplearning.com/chap1.html)
+
 [Backpropagation by example](https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/)  
 [Python source code](https://github.com/mattm/simple-neural-network/blob/master/neural-network.py)  
